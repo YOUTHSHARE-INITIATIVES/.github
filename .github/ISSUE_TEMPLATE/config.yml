@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "Open volunteer roles · Missions bénévoles ouvertes"
+    url: "https://youthshareinitiatives.org/en/join-the-team"
+    about: "Roles in every team and lab · Les missions de chaque pôle et de chaque laboratoire (https://youthshareinitiatives.org/fr/rejoindre-equipe)"
+  - name: "Security · Sécurité"
+    url: "https://github.com/YOUTHSHARE-INITIATIVES/.github/blob/main/SECURITY.md"
+    about: "Vulnerabilities, leaked secrets, personal data · Failles, secrets divulgués, données personnelles"

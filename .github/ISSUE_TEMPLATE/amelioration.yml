@@ -1,0 +1,29 @@
+name: "Improvement · Amélioration"
+description: "A new feature or a change to propose · Une fonction nouvelle ou une modification à proposer"
+labels: ["enhancement · amélioration"]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: "The need · Le besoin"
+      description: "Who needs it, and for which work of the team or lab · Qui en a besoin, et pour quel travail du pôle ou du laboratoire"
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "The proposal · La proposition"
+    validations:
+      required: true
+  - type: input
+    id: team
+    attributes:
+      label: "Team or lab · Pôle ou laboratoire"
+      placeholder: "team-data, lab-compass…"
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: "Personal data · Données personnelles"
+      options:
+        - label: "This issue holds roles and references only (YC-…), with names, emails and phone numbers left out · Ce ticket contient seulement des fonctions et des références (YC-…), sans nom, adresse ni téléphone"
+          required: true

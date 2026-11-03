@@ -1,0 +1,29 @@
+name: "Bug · Anomalie"
+description: "Something to fix in this repository · Un défaut à corriger dans ce dépôt"
+labels: ["bug · anomalie"]
+body:
+  - type: textarea
+    id: seen
+    attributes:
+      label: "What you saw · Ce que vous avez vu"
+      description: "The page, command or file, and what happened · La page, la commande ou le fichier, et ce qui s’est passé"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "What you expected · Ce que vous attendiez"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps to reproduce · Étapes pour reproduire"
+      placeholder: "1. …\n2. …"
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: "Personal data · Données personnelles"
+      options:
+        - label: "This issue holds roles and references only (YC-…), with names, emails and phone numbers left out · Ce ticket contient seulement des fonctions et des références (YC-…), sans nom, adresse ni téléphone"
+          required: true
