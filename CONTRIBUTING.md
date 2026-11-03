@@ -8,6 +8,8 @@ Contributions come from the volunteers of YouthShare’s teams and labs. Each on
 
 Your team lead invites you to the organisation and to your team. You then see the repositories of your team, with the access of your role.
 
+Most YouthShare repositories are private, and your work still shows on your profile: add and verify your YouthShare address (Settings › Emails), then tick “Include private contributions on my profile” (Settings › Public profile). Your commits count on your contribution graph; repository names and contents stay private.
+
 ## Proposing a change
 
 1. Open an issue with one of the forms, or take an issue labelled `good first issue`.
@@ -31,6 +33,8 @@ Les contributions viennent des bénévoles des pôles et des laboratoires de You
 ## Arriver
 
 La ou le responsable de votre pôle vous invite dans l’organisation et dans votre équipe. Vous voyez alors les dépôts de votre pôle, avec les droits de votre mission.
+
+La plupart des dépôts de YouthShare sont privés, et votre travail apparaît quand même sur votre profil : ajoutez et confirmez votre adresse YouthShare (Settings › Emails), puis cochez « Include private contributions on my profile » (Settings › Public profile). Vos commits comptent dans votre graphique de contributions ; les noms et les contenus des dépôts restent privés.
 
 ## Proposer une modification
 
